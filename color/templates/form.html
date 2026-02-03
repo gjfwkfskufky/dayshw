@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Favorite Color Form</h1>
+
+    <form action="" method="POST">
+        {% csrf_token %}
+
+        <label>Name</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Favorite Color</label><br>
+        <input type="text" name="color" required><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
